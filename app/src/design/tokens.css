@@ -507,3 +507,7 @@
   --gradient-accent: linear-gradient(90deg, var(--accent-solid) 0%, var(--accent) 100%);
   --progress-fill: linear-gradient(90deg, rgb(var(--accent-rgb) / 0.85) 0%, var(--accent) 100%);
 }
+
+/* AZONE neutral surfaces; retain semantic status colors. */
+:root,[data-theme="dark"] { --bg-canvas:#171717; --surface-sunken:#191919; --surface-base:#202020; --surface-raised:#292929; --surface-overlay:#303030; --bg-ambient:none; --glass-tint:rgb(32 32 32 / .88); --glass-tint-strong:rgb(37 37 37 / .96); }
+[data-theme="light"] { --bg-canvas:#e9e7e2; --surface-sunken:#e5e3de; --surface-base:#f5f4f0; --surface-raised:#fffefa; --surface-overlay:#fffefa; --bg-ambient:none; --glass-tint:rgb(240 239 235 / .88); --glass-tint-strong:rgb(245 244 240 / .96); }
