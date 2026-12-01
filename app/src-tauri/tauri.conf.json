@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Prism",
+  "productName": "AZONE DOWNLOAD",
   "mainBinaryName": "prism",
   "version": "1.2.13",
   "identifier": "dev.prism.manager",
@@ -16,7 +16,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "Prism",
+        "title": "AZONE DOWNLOAD",
         "url": "index.html",
         "width": 1320,
         "height": 820,
@@ -48,8 +48,8 @@
     "publisher": "Prism",
     "copyright": "Copyright (c) 2026 Jan Sechovec and Prism contributors",
     "category": "Utility",
-    "shortDescription": "Fast multi-connection download manager",
-    "longDescription": "Prism is a fast multi-segment download manager with browser integration, video downloading, queues, a scheduler and a site grabber.",
+    "shortDescription": "AZONE AI model and download manager",
+    "longDescription": "AZONE DOWNLOAD, based on the open-source Prism download manager.",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
