@@ -229,9 +229,17 @@ export default function ModelWindow({ source }: { source: string }) {
 
   const variants = repo?.suggestion.variants ?? [];
   return (
-    <WindowFrame kind="model" title={t("Download a model")} icon={<Icon name="model" size={17} className="text-accent" />} className="torrent hfwin">
+    <WindowFrame kind="model" title="AZONE AI MODEL MANAGER" icon={<Icon name="model" size={17} className="text-accent" />} className="torrent hfwin">
       <div className="wbody">
         <div className="hf-find">
+          <div className="t-small text-secondary">AZONE 3D • Hugging Face</div>
+          <div style={{display:"flex", flexWrap:"wrap", gap:6, marginBlock:8}}>
+            {["Hunyuan3D", "TripoSG", "TripoSR"].map((name) => (
+              <button key={name} type="button" className="btn btn--sm" onClick={() => {
+                setQuery(name); setRepo(null); loaded.current = ""; void search(name);
+              }}>{name}</button>
+            ))}
+          </div>
           <TextField
             value={query}
             onChange={(v) => {
