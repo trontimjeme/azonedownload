@@ -3,7 +3,7 @@
   "productName": "AZONE DOWNLOAD",
   "mainBinaryName": "prism",
   "version": "1.2.13",
-  "identifier": "dev.prism.manager",
+  "identifier": "studio.azone.download",
   "build": {
     "beforeDevCommand": "npm run dev",
     "beforeBuildCommand": "npm run build",
@@ -45,7 +45,7 @@
       "app",
       "dmg"
     ],
-    "publisher": "Prism",
+    "publisher": "AZONE STUDIO",
     "copyright": "Copyright (c) 2026 Jan Sechovec and Prism contributors",
     "category": "Utility",
     "shortDescription": "AZONE AI model and download manager",
@@ -119,15 +119,5 @@
       "../../packaging/linux/README-extension.txt": "extension/README.txt"
     }
   },
-  "plugins": {
-    "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDY2RUU0OTdFODgyRDc0Q0IKUldUTGRDMklma251Wm82Z3NkUEtFcFFiQURoOEJDT3Q2N3NQZE4rQ2s4UXZyMnRyOVlxRGpmdHMK",
-      "endpoints": [
-        "https://github.com/FortoGraphy/prism-download-manager/releases/latest/download/latest.json"
-      ],
-      "windows": {
-        "installMode": "passive"
-      }
-    }
-  }
+  "plugins": {}
 }
