@@ -142,8 +142,8 @@ export default function ModelWindow({ source }: { source: string }) {
   const done = useMemo(() => new Set([...present.onDisk, ...present.listed]), [present]);
   const needsToken = problem === "hf:needsToken" || problem === "hf:badToken" || (!!repo?.gated && !!ctx && !ctx.token);
   // A gated model's files need the token: without one every file would fail.
-  const blocked = !!repo?.gated && !!ctx && !ctx.token;
-  const ready = !!repo && sel.size > 0 && !busy && !!folder.trim() && !blocked;
+  const blocked = !!repo?.gated && (!ctx || !ctx.token);
+  const ready = !!repo && sel.size > 0 && !busy && !!folder.trim() && !blocked && !lowSpace;
 
   const pickVariant = (label: string) => {
     if (!repo) return;
@@ -178,7 +178,7 @@ export default function ModelWindow({ source }: { source: string }) {
   };
 
   const add = async (mode: StartMode | null) => {
-    if (!repo) return;
+    if (!repo || !ready) return;
     setBusy(true);
     const picked = [...sel].sort((a, b) => a - b).map((i) => repo.files[i]);
     const n = await attempt(api.hfAdd({ kind: repo.kind, id: repo.id, sha: repo.sha, files: picked, folder: folder.trim(), mode }), t("Could not add the model"));
