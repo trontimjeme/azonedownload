@@ -114,7 +114,7 @@ export function Sidebar() {
       <div className="brand" data-tauri-drag-region>
         <BrandTile size={28} />
         <span className="brand__name" data-tauri-drag-region>
-          Prism
+          AZONE DOWNLOAD
         </span>
       </div>
       <nav className="nav" ref={navRef} data-more-below={moreBelow || undefined} data-more-above={moreAbove || undefined}>
